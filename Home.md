@@ -1,1 +1,1 @@
-Welcome to the wavepy wiki!
+Documentation
