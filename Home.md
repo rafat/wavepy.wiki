@@ -1,1 +1,1 @@
-| (Documentation) https://github.com/rafat/wavepy/wiki/List-Of-Functions |
+| [Documentation] (https://github.com/rafat/wavepy/wiki/List-Of-Functions) |
