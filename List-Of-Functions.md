@@ -43,7 +43,7 @@ nm- Wavelet name
 idwt\_output - IDWT Output
 
 
-| 1D DWT/IDWT Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/1d-dwt-idwt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/1ddwt.py) |
+| 1D DWT/IDWT Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/1d-dwt-idwt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/1ddwt.py) |
 |:--------------------|:------------------------------------------------------------------------------|:----------------------------------------------------------------------------------|
 
 ## 1D SWT/ISWT Functions
@@ -75,7 +75,7 @@ nm- Wavelet Name
 
 iswtop- ISWT Output
 
-| 1D SWT/ISWT Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/1d-swt-iswt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/1dswt.py) |
+| 1D SWT/ISWT Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/1d-swt-iswt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/1dswt.py) |
 |:--------------------|:------------------------------------------------------------------------------|:----------------------------------------------------------------------------------|
 
 ## 2D DWT/IDWT Functions
@@ -110,7 +110,7 @@ nm- Wavelet name
 
 idwt\_output - IDWT Output
 
-| 2D DWT/IDWT Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/2d-dwt-idwt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/pildwt.py) |
+| 2D DWT/IDWT Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/2d-dwt-idwt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/pildwt.py) |
 |:--------------------|:------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|
 
 ## 2D SWT Functions
@@ -132,7 +132,7 @@ length- Row and column lengths of each approximation and decomposition array. Al
 
 2D ISWT function has not been implemented.
 
-| 2D SWT Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/2d-swt-iswt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/pilswt.py) |
+| 2D SWT Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/2d-swt-iswt.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/pilswt.py) |
 |:---------------|:------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|
 
 ## Convolution
@@ -150,7 +150,7 @@ _numpy.real(c)_
 
 For small 1D direct vectors, direct convolution may be the way to go. **a** and **b** are input functions while **c** is the output.
 
-| Convolution Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/convtest.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/convtest.py) |
+| Convolution Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/convtest.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/convtest.py) |
 |:--------------------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
 
 ## Wavelet Filters
@@ -179,7 +179,7 @@ _**Coiflets:**_ coif1,coif2,coif3,coif4,coif5
 
 _**Symmlets:**_ sym2,........, sym10
 
-| Filter Display Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/filtdisp.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/filtdisp.py) |
+| Filter Display Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/filtdisp.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/filtdisp.py) |
 |:-----------------------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
 
 ## Signal Extension
@@ -205,7 +205,7 @@ _**Symmlets:**_ sym2,........, sym10
 
 **y** Extended signal of length len(x)+2\*a
 
-| 1D Signal Extension Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/exttest1.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/exttest1.py) |
+| 1D Signal Extension Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/exttest1.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/exttest1.py) |
 |:----------------------------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
 
 ## Image Extension
@@ -232,5 +232,5 @@ _**Symmlets:**_ sym2,........, sym10
 
 _Note- I plan to make image extension more flexible as equal extension in all four directions may not be very useful for some images with different sized rows and columns_
 
-| 2D Image Extension Example | [IPython Demo](https://github.com/rafat/wavepy/blob/master/ipython-demo/exttest2.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/exttest2.py) |
+| 2D Image Extension Example | [IPython Demo](http://wavepy.sourceforge.net/ipython-demo/exttest2.html)|[Python Source Code](https://github.com/rafat/wavepy/blob/master/Demos/exttest2.py) |
 |:---------------------------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
